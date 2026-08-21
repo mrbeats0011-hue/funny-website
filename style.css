@@ -1,0 +1,7 @@
+.image {
+    background-image: url('https://imgs.search.brave.com/ptuDb5cMCMx8dX6e5wXNPzyZeUHdKR9SPpGKu3Htrn0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tdmVj/dG9yL3llbGxvdy1l/bW9qaS12ZWN0b3It/YmFja2dyb3VuZC1l/bW90aWNvbnMtd2l0/aC1mdW5ueS1oYXBw/eS1mYWNpYWwtZXhw/cmVzc2lvbnNfNTcy/Mjg4LTExMzguanBn/P3NlbXQ9YWlzX2h5/YnJpZCZ3PTc0MCZx/PTgw');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
